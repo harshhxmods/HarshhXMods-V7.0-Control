@@ -59,6 +59,11 @@
         "key": "blurxmod34555",
         "expirydate": "01-01-2028",
         "Allowoffline": false
-    }
+    },
+    {    "device_id": "34A28A03B70B09E6",
+        "key": "CHIKU",
+        "expirydate": "01-01-2028",
+        "Allowoffline": false
+    }    
 
 ]
