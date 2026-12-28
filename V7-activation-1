@@ -74,6 +74,11 @@
         "key": "HarshXMods-V9@Ikqos",
         "expirydate": "01-01-2027",
         "Allowoffline": false
+    },
+    {        "device_id": "DCD3CC7A65D4DB19",
+        "key": "Real",
+        "expirydate": "01-01-2028",
+        "Allowoffline": false
     }
 
 ]
