@@ -69,6 +69,11 @@
         "key": "PALASHH",
         "expirydate": "01-01-2020",
         "Allowoffline": false
+    },
+    {        "device_id": "76940CDC0531501C",
+        "key": "GUJRATI",
+        "expirydate": "01-01-2028",
+        "Allowoffline": false
     }
 
 ]
