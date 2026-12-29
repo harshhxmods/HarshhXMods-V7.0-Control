@@ -89,7 +89,11 @@
         "key": "Choudhary#110",
         "expirydate": "29-01-2027",
         "Allowoffline": false
-    }
-    
+    },
+    {        "device_id": "76940CDC0531501C",
+        "key": "VIP",
+        "expirydate": "01-01-2028",
+        "Allowoffline": false
+    }    
 
 ]
